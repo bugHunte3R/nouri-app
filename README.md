@@ -1,4 +1,4 @@
-# Nouri
+# Nouri Riad
 
 Application Android pour les musulmans : prière, Qibla, Coran, invocations et espace enfants.
 
@@ -6,7 +6,7 @@ Application Android pour les musulmans : prière, Qibla, Coran, invocations et e
 
 1. Ouvre le lien sur le téléphone et télécharge le fichier.
 2. Ouvre-le. Android demande une fois d'autoriser l'installation depuis ton navigateur : accepte.
-3. Ensuite, Nouri se met à jour depuis Plus > Mise à jour.
+3. Ensuite, Nouri Riad se met à jour depuis Plus > Mise à jour.
 
 Version d'essai : les histoires et une partie des contenus attendent encore la relecture d'une personne qualifiée.
 
